@@ -13,5 +13,6 @@ public class merge {
         name = s.nextLine();
 
         System.out.println(kor + " " + eng + " " + math + " " + name);
+        if(kor + eng + math >=300) System.out.println("Perfect Score!");
     }
 }

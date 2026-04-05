@@ -10,5 +10,8 @@ public class merge {
         eng = s.nextInt();
         math = s.nextInt();
         name = s.nextLine();
+        name = s.nextLine();
+
+        System.out.println(kor + " " + eng + " " + math + " " + name);
     }
 }
